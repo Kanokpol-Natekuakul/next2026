@@ -1,5 +1,6 @@
 import Card from "@/components/Card";
 import Image from "next/image";
+import { supabase } from "@/libs/supabase";
 
 const items = [
   { imgUrl: "/images/image.png", title: "Captain", description: "So Smart" },
@@ -7,7 +8,9 @@ const items = [
   // { imgUrl: "/images/card-image.jpg", title: "Thor", description: "God of Thunder" },
 ];
 
-export default function Home() {
+export default async function Home() {
+  const { data, error } = await supabase.from('albums').select('*')
+  console.log('data:', data, 'error:', error)
   return (
     <div className="p-6">
       <h1 className="text-3xl font-bold mb-6">Hello world!</h1>

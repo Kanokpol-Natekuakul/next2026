@@ -4,6 +4,8 @@ const routes = [
   { name: "Home", href: "/" },
   { name: "Users", href: "/users" },
   { name: "Products", href: "/products" },
+  { name: "Artists", href: "/artists" },
+  { name: "Songs", href: "/songs" },
 ];
 
 const user = {
